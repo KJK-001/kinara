@@ -1,0 +1,19 @@
+KINARA PRIME SERVICES - PORTFOLIO & ENQUIRY ASSISTANT UPGRADE
+
+Included:
+- Added Our Work navigation and a premium animated portfolio section using the four existing poster assets.
+- Added a floating guided service assistant with quick service choices, basic approved responses, and WhatsApp handover.
+- Added responsive styling and reduced reliance on the old poster gallery alone.
+- Kept the existing pages, service cards, FAQ, Knowledge Hub, application form, contact details and poster assets.
+
+IMPORTANT LIMITATION:
+The assistant in this package is a guided, rule-based website assistant, not a generative AI model. It does not store leads in a database and does not send messages automatically. It opens WhatsApp for the visitor to send the enquiry. A true AI receptionist requires a secure server-side AI API integration and an API key configured as a Render environment variable. Never place an API key in HTML or JavaScript.
+
+DEPLOYMENT:
+1. Keep a backup of the current live project.
+2. Replace the project files in your GitHub repository with these files (or upload the changed files).
+3. Commit and push to the branch connected to Render.
+4. Wait for the Render deployment to finish, then test desktop and mobile.
+5. Test every WhatsApp CTA, the application form, navigation, FAQs, Knowledge Hub and the new assistant.
+
+The package has not been deployed to Render. Review all service descriptions and sample portfolio images before publishing.
