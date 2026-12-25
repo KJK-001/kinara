@@ -586,4 +586,20 @@ footer i { margin-right: 8px; color: #ffcc00; }
 .faq {
   margin-top: 3rem;      /* adds space above the FAQ section */
 }
+.footer-legal-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 18px;
+}
 
+.footer-legal-links a {
+    color: #d6ad55;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer-legal-links a:hover {
+    text-decoration: underline;
+}
